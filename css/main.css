@@ -188,7 +188,7 @@ body {
 }
 /*header nav*/
 .navbar {
-  padding-top: 89px;
+  padding-top: 40px;
   padding-bottom: 55.1px;
 }
 .link-parent {
@@ -333,6 +333,10 @@ main {
   }
   .link-parent img {
     display: block;
+  }
+  .grid .left img {
+    width: 100%;
+    height: 100%;
   }
   .hero-text h1 {
     font-size: 40px;
