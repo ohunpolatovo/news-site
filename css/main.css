@@ -312,8 +312,57 @@ hr {
   border: 1px solid #333;
   margin: 20px 0;
 }
+/*footer*/
+.footer {
+  padding-top: 71px;
+  padding-bottom: 124px;
+}
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+.continer1 span {
+  max-width: 226px;
+  height: auto;
+}
+.continer1 {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  h2 {
+    margin-bottom: 12px;
+    color: #c5c6ce;
+    font-size: 32px;
+    line-height: 32px;
+  }
+  h4 {
+    color: black;
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 800;
+    margin-bottom: 9px;
+    cursor: pointer;
+  }
+  p {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 26px;
+    color: #5e607a;
+  }
+}
+.continer1 h4:hover {
+  color: #f15d51;
+}
+
 main {
   flex-grow: 1;
+}
+@media (max-width: 1100px) {
+  .footer-content {
+    flex-wrap: wrap;
+  }
 }
 @media (max-width: 1050px) {
   .hero-text h1 {
@@ -325,6 +374,19 @@ main {
   }
   .hero-text {
     margin-bottom: 30px;
+  }
+}
+@media (max-width: 780px) {
+  .footer-content {
+    display: block;
+  }
+  .continer1 span {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+  .footer-content .continer1 {
+    margin-bottom: 25px;
   }
 }
 @media (max-width: 600px) {
